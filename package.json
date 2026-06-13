@@ -1,0 +1,15 @@
+{
+  "name": "project-03-e-greeting-card",
+  "version": "1.0.0",
+  "description": "W2 Project 03: E-Greeting Card - Build an interactive greeting card with flip animation and audio",
+  "main": "index.html",
+  "scripts": {
+    "start": "servor --reload"
+  },
+  "keywords": ["javascript", "dom", "events", "classList", "audio", "animations", "web-development"],
+  "author": "Telebort Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "servor": "^4.0.2"
+  }
+}
